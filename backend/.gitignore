@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+
+# File uploads
+uploads/
+
+# OS/IDE files
+.DS_Store
+.idea/
+.vscode/

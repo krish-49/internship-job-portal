@@ -1,6 +1,6 @@
 import { useState } from "react";
 import API from "../services/api";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 function Register() {
   const [form, setForm] = useState({
@@ -34,24 +34,23 @@ function Register() {
     }
   };
 
-
   return (
-    <div className="min-h-screen flex items-center justify-center">
+    <div className="min-h-screen flex items-center justify-center bg-background px-4 text-white">
 
-      <div className="bg-white p-8 rounded-lg shadow-md">
+      <div className="bg-surface p-8 rounded-2xl shadow-2xl w-full max-w-md border border-accent/30">
 
-        <h2 className="text-2xl font-bold text-center mb-6 text-gray-800">
+        <h2 className="text-3xl font-bold text-center mb-6 text-accent">
           Create Account
         </h2>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <form onSubmit={handleSubmit} className="space-y-5">
 
           <input
             name="name"
             placeholder="Full Name"
             onChange={handleChange}
             required
-            className="w-full px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400 text-black"
+            className="w-full bg-transparent text-white border-2 border-accent/40 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition"
           />
 
           <input
@@ -60,7 +59,7 @@ function Register() {
             placeholder="Email Address"
             onChange={handleChange}
             required
-            className="w-full px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400 text-black"
+            className="w-full bg-transparent text-white border-2 border-accent/40 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition"
           />
 
           <input
@@ -69,13 +68,13 @@ function Register() {
             placeholder="Password"
             onChange={handleChange}
             required
-            className="w-full px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400 text-black"
+            className="w-full bg-transparent text-white border-2 border-accent/40 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition"
           />
 
           <select
             name="role"
             onChange={handleChange}
-            className="w-full px-3 py-2 border rounded bg-white focus:outline-none focus:ring-2 focus:ring-blue-400 text-black"
+            className="w-full bg-surface text-white border-2 border-accent/40 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent transition"
           >
             <option value="student">Student</option>
             <option value="recruiter">Recruiter</option>
@@ -83,24 +82,23 @@ function Register() {
 
           <button
             type="submit"
-            className="w-full bg-blue-600 text-white py-2 rounded font-medium hover:bg-blue-700 transition"
+            className="w-full bg-accent text-black py-2 rounded-lg font-semibold hover:shadow-[0_0_15px_var(--color-accent)] hover:scale-[1.02] transition-all duration-200"
           >
             Register
           </button>
 
         </form>
 
-        <p className="text-center text-sm text-gray-600 mt-4">
+        <p className="text-center text-sm text-gray-400 mt-5">
           Already have an account?{" "}
-          <a href="/" className="text-blue-600 hover:underline">
+          <Link to="/" className="text-accent hover:underline">
             Login
-          </a>
+          </Link>
         </p>
 
       </div>
     </div>
   );
-
 }
 
 export default Register;

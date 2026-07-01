@@ -9,12 +9,12 @@ function Navbar({ role }) {
   };
 
   return (
-    <div className="bg-[#1a1a1a] text-white px-6 py-4
+    <div className="bg-background text-white px-6 py-4
                 flex justify-between items-center
-                border-b border-[#14FFEC]/30">
+                border-b border-accent/30 shadow-md">
 
       {/* Logo */}
-      <h1 className="font-bold text-xl text-[#14FFEC] tracking-wide">
+      <h1 className="font-bold text-xl text-accent tracking-wide cursor-pointer" onClick={() => navigate("/dashboard")}>
         Internship Portal
       </h1>
 
@@ -23,7 +23,7 @@ function Navbar({ role }) {
 
         <Link
           to="/dashboard"
-          className="hover:text-[#14FFEC] transition"
+          className="hover:text-accent transition"
         >
           Dashboard
         </Link>
@@ -31,7 +31,7 @@ function Navbar({ role }) {
         {role === "student" && (
           <Link
             to="/jobs"
-            className="hover:text-[#14FFEC] transition"
+            className="hover:text-accent transition"
           >
             Jobs
           </Link>
@@ -40,7 +40,7 @@ function Navbar({ role }) {
         {role === "recruiter" && (
           <Link
             to="/post-job"
-            className="hover:text-[#14FFEC] transition"
+            className="hover:text-accent transition"
           >
             Post Job
           </Link>
@@ -49,7 +49,7 @@ function Navbar({ role }) {
         {role === "admin" && (
           <Link
             to="/dashboard"
-            className="hover:text-[#14FFEC] transition"
+            className="hover:text-accent transition"
           >
             Approvals
           </Link>

@@ -26,15 +26,15 @@ function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-[#212121] px-4">
+    <div className="min-h-screen flex items-center justify-center bg-background px-4 text-white">
 
       <div
-        className="bg-[#2f2f2f] p-8 rounded-2xl shadow-2xl
+        className="bg-surface p-8 rounded-2xl shadow-2xl
                w-full max-w-md
-               border border-[#14FFEC]/30"
+               border border-accent/30"
       >
 
-        <h2 className="text-3xl font-bold text-center mb-6 text-[#14FFEC]">
+        <h2 className="text-3xl font-bold text-center mb-6 text-accent">
           Login
         </h2>
 
@@ -46,11 +46,11 @@ function Login() {
             placeholder="Email"
             onChange={e => setEmail(e.target.value)}
             className="w-full bg-transparent text-white
-                   border-2 border-[#14FFEC]/40
+                   border-2 border-accent/40
                    rounded-lg px-4 py-2
                    focus:outline-none focus:ring-2
-                   focus:ring-[#14FFEC]
-                   focus:border-[#14FFEC]
+                   focus:ring-accent
+                   focus:border-accent
                    transition"
           />
 
@@ -60,20 +60,20 @@ function Login() {
             placeholder="Password"
             onChange={e => setPassword(e.target.value)}
             className="w-full bg-transparent text-white
-                   border-2 border-[#14FFEC]/40
+                   border-2 border-accent/40
                    rounded-lg px-4 py-2
                    focus:outline-none focus:ring-2
-                   focus:ring-[#14FFEC]
-                   focus:border-[#14FFEC]
+                   focus:ring-accent
+                   focus:border-accent
                    transition"
           />
 
           {/* Submit */}
           <button
             type="submit"
-            className="w-full bg-[#14FFEC] text-black
+            className="w-full bg-accent text-black
                    py-2 rounded-lg font-semibold
-                   hover:shadow-[0_0_15px_#14FFEC]
+                   hover:shadow-[0_0_15px_var(--color-accent)]
                    hover:scale-[1.02]
                    transition-all duration-200"
           >
@@ -89,7 +89,7 @@ function Login() {
 
           <Link
             to="/register"
-            className="text-[#14FFEC] hover:underline"
+            className="text-accent hover:underline"
           >
             Register
           </Link>
